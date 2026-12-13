@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-13",
+    "sentiment": "中性",
+    "score": 50,
+    "change": "+0%",
+    "sectors": 48
+  },
+  {
     "date": "2026-12-12",
     "sentiment": "偏多",
     "score": 57,
@@ -201,12 +208,5 @@
     "score": 50,
     "change": "+0%",
     "sectors": 51
-  },
-  {
-    "date": "2026-11-11",
-    "sentiment": "偏空",
-    "score": 44,
-    "change": "+0%",
-    "sectors": 45
   }
 ]
